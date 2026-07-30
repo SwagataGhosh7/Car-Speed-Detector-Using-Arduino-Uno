@@ -3,12 +3,12 @@
 
 ##  Features
 
-- 🚘 Detects passing vehicles
-- ⚡ Calculates vehicle speed in real time
-- 📟 Displays speed on a 16x2 LCD (I2C)
-- 🔴 Uses IR sensors for vehicle detection
-- 🎯 Accurate measurement over a fixed distance
-- 💡 Simple and low-cost implementation
+-  Detects passing vehicles
+-  Calculates vehicle speed in real time
+-  Displays speed on a 16x2 LCD (I2C)
+-  Uses IR sensors for vehicle detection
+-  Accurate measurement over a fixed distance
+-  Simple and low-cost implementation
 
 ##  Components Used
 
